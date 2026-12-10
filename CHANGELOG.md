@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.2] - 2026-12-10
+
+### <!-- 7 -->⚙️ Miscellaneous Tasks
+
+- Add .cast.lua build config
+
+## [0.1.1] - 2026-08-21
+
 ## [0.1.1] - 2026-08-21
 
 ### <!-- 0 -->⛰️  Features
